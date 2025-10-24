@@ -4,6 +4,45 @@
   box-sizing: border-box;
 }
 
-.container{
-    
+body {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(240, 221, 221, 0.8);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  ;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+#change-color-btn {
+  padding: 10px 20px;
+  background: purple;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 1rem;
+  transition: all 0.3s ease;
+}
+
+
+#color-box{
+  width: 100px;
+  height: 100px;
+  background-color: rgb(230, 224, 224);
+  margin: 20px auto;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
 }
